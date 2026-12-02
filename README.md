@@ -18,9 +18,6 @@ config:
     tertiaryColor: "#192633"
     lineColor: "#8B9DB0"
     textColor: "#E6EDF3"
-    attributeBackgroundColorOdd: "#161B22"
-    attributeBackgroundColorEven: "#1C2530"
-    edgeLabelBackground: "#192633"
 ---
 erDiagram
 
